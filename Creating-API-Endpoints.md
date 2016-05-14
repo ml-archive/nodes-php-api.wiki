@@ -86,7 +86,7 @@ same name across multiple versions.
 If you're using Laravel 5.1 you can see the registered routes using Artisan.
 
 ```
-$ php artisan api:routes
+$ php artisan nodes:api:routes
 ```
 
 This command behaves the same as the `route:list` command that Laravel ships with.
