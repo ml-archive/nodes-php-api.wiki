@@ -132,11 +132,11 @@ You can configure this in your `.env`. file, however, for more complex configura
 
 ```php
 $app['Dingo\Api\Transformer\Factory']->setAdapter(function ($app) {
-    $fractal = new League\Fractal\Manager;
+    $fractal = new Nodes\Api\Transformers\Manager;
 
     $fractal->setSerializer(new League\Fractal\Serializer\JsonApiSerializer);
 
-    return new Dingo\Api\Transformer\Adapter\Fractal($fractal);
+    return new Nodes\Api\Transformer\Adapter($fractal);
 });
 ```
 
